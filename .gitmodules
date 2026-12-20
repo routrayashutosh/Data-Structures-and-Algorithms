@@ -1,0 +1,6 @@
+[submodule "CSES"]
+	path = CSES
+	url = git@github.com:routrayashutosh/CSES.git
+[submodule "LeetCode"]
+	path = LeetCode
+	url = git@github.com:routrayashutosh/LeetCode.git
